@@ -1,0 +1,60 @@
+﻿@model Employee
+<div class="container mt-5">
+
+    <form method="post">
+
+        <input asp-for="Id" hidden />
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Name
+            </label>
+
+            <input asp-for="Name"
+                   class="form-control" />
+
+        </div>
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Full Address
+            </label>
+
+            <input asp-for="FullAdress"
+                   class="form-control" />
+
+        </div>
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Image Url
+            </label>
+
+            <input asp-for="ImageUrl"
+                   class="form-control" />
+
+        </div>
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Position
+            </label>
+
+            <select asp-for="PositionId"
+                    asp-items="ViewBag.Positions"
+                    class="form-select">
+            </select>
+
+        </div>
+
+        <button class="btn btn-warning">
+            Update
+        </button>
+
+    </form>
+
+</div>

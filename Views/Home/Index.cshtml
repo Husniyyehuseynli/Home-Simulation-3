@@ -1,0 +1,28 @@
+﻿@model List<Employee>
+
+@foreach (var item in Model)
+{
+    <div class="col-md-3 col-sm-6">
+
+        <div class="team-wrapper">
+
+            <img src="~/assets/images/@item.ImageUrl"
+                 class="img-responsive">
+
+            <div class="team-des">
+
+                <h4>@item.Name</h4>
+
+                <span>@item.Position.Name</span>
+
+                <a asp-action="Details"
+                       asp-route-id="@item.Id">
+                    Details
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+}
